@@ -1,0 +1,28 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { SITE_TITLE } from '../consts';
+---
+
+<!doctype html>
+<html lang="vi">
+  <head>
+    <BaseHead title={`Không tìm thấy trang | ${SITE_TITLE}`} description="Trang này không tồn tại hoặc đã được chuyển đi." />
+    <meta name="robots" content="noindex" />
+  </head>
+  <body>
+    <Header />
+    <main id="noi-dung">
+      <div class="wrap page-head">
+        <p class="eyebrow">Lỗi 404</p>
+        <h1>Không tìm thấy trang</h1>
+        <p class="lead">Trang này không tồn tại hoặc đã được chuyển đi.</p>
+      </div>
+      <div class="wrap page-body">
+        <p class="empty"><a class="more" href="/">Về trang chủ &rarr;</a> &nbsp; <a class="more" href="/blog">Xem tất cả bài viết &rarr;</a></p>
+      </div>
+    </main>
+    <Footer />
+  </body>
+</html>
